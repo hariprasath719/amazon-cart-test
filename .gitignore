@@ -1,0 +1,20 @@
+# IDE
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Virtual env
+venv/
+.venv/
+
+# Reports
+result/logs/
+result/traces/
+playwright-report/
+test-results/
+
+# OS
+.DS_Store
